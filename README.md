@@ -11,7 +11,7 @@
 
 **1.** Install **[Tampermonkey](https://www.tampermonkey.net/)**.
 
-**2.** Go to `chrome://extensions` → **Tampermonkey** → **Details** → turn on **Allow User Scripts**.
+**2.** Go to `Extensions` → **Tampermonkey** → **Details** → turn on **Allow User Scripts**.
 
 **3.** Tampermonkey → **Dashboard** → **Settings** → **Config mode: Advanced** → turn on **Auto reload** → **Save**.
 
