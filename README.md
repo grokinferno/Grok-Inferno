@@ -14,8 +14,9 @@
 
 ## Features
 - Finds Grok images and videos on X, Reddit and Discord.
-- Saves them all in one gallery.
-- Open the gallery anytime from the Tampermonkey menu.
+- Account backup.
+- Advanced access to internal information.
+- All posts saved in one gallery.
 - Download, sort and back up your media.
 
 ## Screenshots
