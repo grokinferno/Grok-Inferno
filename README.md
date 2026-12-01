@@ -25,7 +25,7 @@
 Leave a tip and help keep it up to date and add with new features:
 https://ko-fi.com/grokinferno
 
-## Screenshots
+# Screenshots
 <p align="center"><img src="https://raw.githubusercontent.com/grokinferno/Grok-Inferno/refs/heads/main/Assets/01.png" width="800"></p>
 <p align="center"><img src="https://raw.githubusercontent.com/grokinferno/Grok-Inferno/refs/heads/main/Assets/02.png" width="800"></p>
 <p align="center"><img src="https://raw.githubusercontent.com/grokinferno/Grok-Inferno/refs/heads/main/Assets/03.png" width="800"></p>
