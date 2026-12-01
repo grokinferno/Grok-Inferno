@@ -21,3 +21,5 @@
 ## Screenshots
 <p align="center"><img src="https://raw.githubusercontent.com/grokinferno/Grok-Inferno/refs/heads/main/Assets/01.png" width="800"></p>
 <p align="center"><img src="https://raw.githubusercontent.com/grokinferno/Grok-Inferno/refs/heads/main/Assets/02.png" width="800"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/grokinferno/Grok-Inferno/refs/heads/main/Assets/03.png" width="800"></p>
+
