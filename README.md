@@ -19,6 +19,10 @@
 - All posts saved in one gallery.
 - Download, sort and back up your media.
 
+## Did you like the project?
+Make a donation and help keep it up to date and add new features.
+https://ko-fi.com/grokinferno
+
 ## Screenshots
 <p align="center"><img src="https://raw.githubusercontent.com/grokinferno/Grok-Inferno/refs/heads/main/Assets/01.png" width="800"></p>
 <p align="center"><img src="https://raw.githubusercontent.com/grokinferno/Grok-Inferno/refs/heads/main/Assets/02.png" width="800"></p>
