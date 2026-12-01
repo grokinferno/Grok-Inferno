@@ -1,7 +1,7 @@
 # Grok Inferno Features
 - Finds Grok images and videos on X, Reddit and Discord web.
 - Account backup.
-- Advanced access to internal information. (parents, creation date, prompts and more)
+- Advanced access to internal information. (Parents, creation date, prompts and more)
 - All posts saved in one gallery.
 - Download, sort and back up your media.
 
