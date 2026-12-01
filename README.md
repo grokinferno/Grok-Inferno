@@ -19,4 +19,5 @@
 - Download, sort and back up your media.
 
 ## Screenshots
-<p align="center"><img src="https://raw.githubusercontent.com/grokinferno/Grok-Inferno/refs/heads/main/Assets/01.png" width="120" src="https://raw.githubusercontent.com/grokinferno/Grok-Inferno/refs/heads/main/Assets/02.png" width="120"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/grokinferno/Grok-Inferno/refs/heads/main/Assets/01.png" width="300"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/grokinferno/Grok-Inferno/refs/heads/main/Assets/02.png" width="300"></p>
