@@ -20,7 +20,7 @@
 - Download, sort and back up your media.
 
 ## Did you like the project?
-Make a donation and help keep it up to date and add new features.
+Leave a tip and help keep it up to date and add with new features.
 https://ko-fi.com/grokinferno
 
 ## Screenshots
