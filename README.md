@@ -7,7 +7,7 @@
 
 ---
 
-# Grok Inferno — Install
+# Installation
 
 **1.** Install **[Tampermonkey](https://www.tampermonkey.net/)**.
 
