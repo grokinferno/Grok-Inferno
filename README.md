@@ -1,4 +1,4 @@
-## Grok Inferno Features
+# Grok Inferno Features
 - Finds Grok images and videos on X, Reddit and Discord web.
 - Account backup.
 - Advanced access to internal information.
@@ -21,7 +21,7 @@
 
 ---
 
-## Did you like the project?
+# Did you like the project?
 Leave a tip and help keep it up to date and add with new features:
 https://ko-fi.com/grokinferno
 
